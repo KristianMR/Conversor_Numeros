@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">ConversorNumeros</string>
+    <string name="btn_convertir">Convertir</string>
+    <string name="hint_input">Ingrese un número decimal (ej. 123 o -45)</string>
+    <string name="txt_binario">Binario: </string>
+    <string name="txt_octal">Octal: </string>
+    <string name="txt_hexadecimal">Hexadecimal: </string>
+</resources>
